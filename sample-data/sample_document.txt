@@ -1,0 +1,57 @@
+# Machine Learning Fundamentals
+
+## What is Machine Learning?
+
+Machine Learning (ML) is a subset of artificial intelligence that enables systems to learn
+and improve from experience without being explicitly programmed. ML focuses on developing
+computer programs that can access data and use it to learn for themselves.
+
+## Types of Machine Learning
+
+### Supervised Learning
+- Learning from labeled training data
+- Examples: Classification, Regression
+- Algorithms: Linear Regression, Decision Trees, SVM, Neural Networks
+
+### Unsupervised Learning
+- Finding patterns in unlabeled data
+- Examples: Clustering, Dimensionality Reduction
+- Algorithms: K-Means, PCA, Autoencoders
+
+### Reinforcement Learning
+- Learning through rewards and penalties
+- Examples: Game playing, Robotics
+- Algorithms: Q-Learning, PPO, Actor-Critic
+
+## Deep Learning
+
+Deep learning uses neural networks with many layers (deep neural networks) to learn
+representations of data with multiple levels of abstraction.
+
+Key architectures:
+- **CNN**: Image recognition, computer vision
+- **RNN/LSTM**: Sequential data, time series, NLP
+- **Transformer**: Modern NLP, GPT, BERT, LLMs
+- **GAN**: Image generation, data augmentation
+
+## Large Language Models (LLMs)
+
+LLMs are deep learning models trained on massive text datasets. They can:
+- Generate coherent text
+- Answer questions
+- Summarize documents
+- Translate languages
+- Write code
+
+Popular LLMs: GPT-4, Claude, Llama, Mistral, Gemini
+
+## RAG (Retrieval-Augmented Generation)
+
+RAG combines retrieval systems with generative models:
+1. Index documents in a vector database
+2. Retrieve relevant chunks for each query
+3. Provide context to the LLM
+4. Generate grounded, accurate responses
+
+Benefits: Reduces hallucination, enables domain-specific knowledge,
+cites sources, works with private data.
